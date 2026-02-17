@@ -17,7 +17,8 @@ A smart, user-centric mobile application that offers personalized Ayurvedic heal
 ### 2.1 User Authentication System
 
 #### 2.1.1 User Login
-- Support both phone number (OTP-based) and email-based login/signup
+- Support phone number (OTP-based), email-based, and Gmail login/signup
+- Gmail login using OSS Google login method
 - Basic onboarding flow collecting:
   - Age
   - Gender

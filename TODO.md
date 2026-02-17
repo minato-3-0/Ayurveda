@@ -51,6 +51,12 @@
 - Color scheme: Earth tones with green and orange accents for Ayurvedic theme
 - All core features implemented successfully
 - Lint passed with no errors
+- **Google Authentication**: Users can now sign up/login directly with Gmail
+  - Uses Supabase SSO (Single Sign-On) with domain 'miaoda-gg.com'
+  - Automatic profile creation for Google users
+  - Seamless integration with existing email/phone auth
+  - Configuration guide available in GOOGLE_AUTH_SETUP.md
+  - User needs to enable Google provider in Supabase Dashboard
 - Enhanced visual design with:
   - Radial gradient backgrounds with primary/secondary colors
   - Dot and grid patterns for texture
