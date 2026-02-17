@@ -16,19 +16,31 @@ The application will be available at: `http://localhost:5173`
 
 ## ⚙️ Required Configuration
 
-### Google Authentication Setup (REQUIRED)
+### 🚨 CRITICAL: Google Authentication Setup (REQUIRED)
 
-**Google login will NOT work until you complete this:**
+**You are seeing this error:**
+```
+Error 400: "Unsupported provider: provider is not enabled"
+```
 
-1. Go to [Supabase Dashboard](https://supabase.com/dashboard)
-2. Select project: `mdpzmmvsonjershziahr`
-3. Navigate to: **Authentication** → **Providers**
-4. Find **Google** and toggle it **ON**
-5. Click **Save**
+**This means Google provider is NOT enabled in Supabase.**
 
-**That's it!** Google login will now work.
+### ✅ Fix This Error (5 Minutes):
 
-📖 For detailed instructions, see: [GOOGLE_AUTH_SETUP.md](./GOOGLE_AUTH_SETUP.md)
+1. **Open Supabase Dashboard**: https://supabase.com/dashboard
+2. **Select project**: `mdpzmmvsonjershziahr`
+3. **Go to**: Authentication → Providers
+4. **Find Google** in the list
+5. **Toggle Google to ON** (turn it green)
+6. **Click Save**
+7. **Wait 1 minute**
+8. **Test again**: http://localhost:5173/login
+
+📖 **Detailed instructions**: [ENABLE_GOOGLE_PROVIDER.md](./ENABLE_GOOGLE_PROVIDER.md)
+
+**Without this step, Google login will NOT work!**
+
+---
 
 ### OpenAI API Key (For AI Chatbot)
 

@@ -58,7 +58,11 @@
   - Trigger handles both INSERT (OAuth users) and UPDATE (email confirmation)
   - Extracts user's full name from Google profile metadata
   - Seamless integration with existing email/phone auth
-  - **IMPORTANT**: User MUST enable Google provider in Supabase Dashboard for this to work
+  - **⚠️ CRITICAL REQUIREMENT**: User MUST enable Google provider in Supabase Dashboard
+    * Error if not enabled: "Unsupported provider: provider is not enabled" (400)
+    * Fix: Supabase Dashboard → Authentication → Providers → Google → Toggle ON → Save
+    * Takes 5 minutes to configure
+    * See: ENABLE_GOOGLE_PROVIDER.md or FIX_GOOGLE_ERROR.md for step-by-step guide
   - Configuration guide: GOOGLE_AUTH_SETUP.md
   - Testing instructions: GOOGLE_AUTH_TESTING.md
   - Redirect URL configured to go directly to /dashboard after successful auth
