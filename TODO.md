@@ -52,11 +52,16 @@
 - All core features implemented successfully
 - Lint passed with no errors
 - **Google Authentication**: Users can now sign up/login directly with Gmail
-  - Uses Supabase SSO (Single Sign-On) with domain 'miaoda-gg.com'
-  - Automatic profile creation for Google users
+  - Uses Supabase OAuth (NOT SSO) for proper Google authentication
+  - Fixed issue: Users are now automatically logged in after Google auth (no additional login needed)
+  - Automatic profile creation for Google users via updated trigger
+  - Trigger handles both INSERT (OAuth users) and UPDATE (email confirmation)
+  - Extracts user's full name from Google profile metadata
   - Seamless integration with existing email/phone auth
-  - Configuration guide available in GOOGLE_AUTH_SETUP.md
-  - User needs to enable Google provider in Supabase Dashboard
+  - **IMPORTANT**: User MUST enable Google provider in Supabase Dashboard for this to work
+  - Configuration guide: GOOGLE_AUTH_SETUP.md
+  - Testing instructions: GOOGLE_AUTH_TESTING.md
+  - Redirect URL configured to go directly to /dashboard after successful auth
 - Enhanced visual design with:
   - Radial gradient backgrounds with primary/secondary colors
   - Dot and grid patterns for texture
