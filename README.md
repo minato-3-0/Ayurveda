@@ -1,3 +1,7 @@
+# Welcome to Your Miaoda Project
+Miaoda Application Link URL
+    URL:https://medo.dev/projects/app-9nyarvfv57gh
+
 # Ayurvedic Health Advisor - Quick Start
 
 ## 🚀 Getting Started
@@ -206,3 +210,4 @@ For issues or questions:
 ## 📄 License
 
 © 2026 Ayurvedic Health Advisor. All rights reserved.
+# Ayurveda
